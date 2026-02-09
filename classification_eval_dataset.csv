@@ -1,0 +1,501 @@
+ticket_id,text,true_label,predicted_label,confidence_score,difficulty
+TKT-00231,I need to update my shipping address linked to my subscription for future orders. The old one is no longer valid.,account,billing,0.363,easy
+TKT-00244,I'd like to upgrade my current plan to the 'Pro' tier. What's the process for that?,account,account,0.77,easy
+TKT-00120,"Hello, I've noticed that custom fonts are no longer rendering correctly in the editor. They used to work perfectly fine, but now it's defaulting to a generic font. Is this a display bug?",technical,technical,0.864,easy
+TKT-00284,"I've been trying to change my profile picture for an hour now, and it just won't stick. This is ridiculous. Can someone please help me get my avatar updated?",account,billing,0.558,medium
+TKT-00129,"I accidentally deleted an important project folder in the app, and I can't find a way to restore it. Is there a recovery option or a trash bin I'm missing? This is critical for my work.",technical,general,0.688,medium
+TKT-00380,"The assembly kit arrived, but it's missing some crucial screws and a wrench. The box wasn't damaged at all, but the parts aren't all there to put it together.",shipping,general,0.42,medium
+TKT-00466,I was wondering about different pricing tiers you offer. Could you give me a general idea of what's available beyond the basic plan?,general,general,0.974,medium
+TKT-00397,The tracking portal on your website isn't working for my order #CXZ-70809. It just shows 'processing' even though it shipped days ago. Is there a technical glitch?,shipping,billing,0.408,hard
+TKT-00168,Something is wrong with my data display.,technical,technical,0.975,hard
+TKT-00100,"I signed up for a free trial that was supposed to end yesterday, but I've just received an email stating I've been charged for the full monthly subscription. I'd like to dispute this charge as I intended to cancel before the trial ended.",billing,billing,0.947,medium
+TKT-00249,"I can't log into my account at all. It just keeps giving me a 'login failed' error, even with the correct password. This is super frustrating!",account,shipping,0.636,hard
+TKT-00493,Where can I find information about your company's mission statement or values? I like to understand the ethos of companies I support.,general,technical,0.465,easy
+TKT-00428,Is there a way to integrate your service with HubSpot? I can't find anything in the documentation. This is a crucial feature for my workflow.,general,technical,0.515,hard
+TKT-00182,"I'm encountering an 'Error 404: Page Not Found' when trying to view my past invoices, even though the link appears correct. Could you please check if there's a technical issue on your end?",technical,technical,0.674,easy
+TKT-00076,"My account shows an overdue payment even though I paid last week. Your system must have a bug, because the money left my bank! Can you confirm payment and remove the late fee? This is urgent.",billing,technical,0.509,hard
+TKT-00497,Are you planning on offering any new services or products in the coming year? I'm curious about what's next for your platform.,general,general,0.845,easy
+TKT-00199,"The search function within the app isn't working correctly. When I search for specific keywords, it either returns irrelevant results or nothing at all, even for items I know are there. It was fine last week.",technical,technical,0.781,medium
+TKT-00422,What are your operating hours for customer support? I couldn't find them clearly on the website.,general,general,0.789,easy
+TKT-00364,"The tracking number for order #OPQ33445 hasn't updated in 3 days. It still shows 'label created'. Can you check on this, please?",shipping,shipping,0.739,easy
+TKT-00272,"Hey, can you tell me what my current subscription level is and when it's set to renew? Just checking on my plan details.",account,account,0.771,easy
+TKT-00273,Are there any differences in features or pricing when choosing an annual subscription over a monthly one for the Pro plan?,account,account,0.797,easy
+TKT-00349,I received the wrong item in my package. I ordered a blue shirt but got a red one. This is very frustrating.,shipping,shipping,0.806,easy
+TKT-00459,Where can I find your terms of service?,general,general,0.919,easy
+TKT-00079,"My membership expired last week, but I just got billed again. What gives? I thought it wouldn't auto-renew.",billing,billing,0.839,hard
+TKT-00243,My name is spelled incorrectly in my profile. It says 'Johne Doe' instead of 'John Doe'. Can you correct it for me?,account,account,0.92,easy
+TKT-00082,Why was I charged twice this month??? This is completely unacceptable!,billing,billing,0.894,easy
+TKT-00372,"My monthly subscription box didn't arrive this month. I checked my account, and I'm still subscribed and my payment went through. Why didn't my box ship out?",shipping,technical,0.439,hard
+TKT-00481,Just wanted to say your new interface is fantastic! Really smooth and easy to use. Great job!,general,general,0.931,easy
+TKT-00352,"My monthly subscription box didn't arrive this month. Was it a shipping error, or is there an issue with my subscription payment?",shipping,shipping,0.685,hard
+TKT-00407,I'm trying to find information about your company's sustainability initiatives and environmental impact. Where can I find detailed reports or policies on this?,general,general,0.723,medium
+TKT-00063,My payment failed. How can I update my credit card details so my service isn't interrupted?,billing,account,0.354,easy
+TKT-00456,Do you offer any discounts for non-profits?,general,general,0.92,easy
+TKT-00358,"Can I provide specific instructions for the delivery driver, like 'leave package behind the gate'?",shipping,shipping,0.697,medium
+TKT-00119,"The search function within the application has stopped working entirely since yesterday. No matter what I type, it returns no results, even for things I know exist. This severely impacts my workflow.",technical,account,0.749,easy
+TKT-00432,"Just wanted to provide some feedback: your mobile app sometimes crashes when I'm trying to upload files. It's not consistent, but it happens enough to be annoying. Might want to look into that.",general,shipping,0.717,hard
+TKT-00447,"Hey, quick question - how do I export my data? Can't seem to find the option.",general,general,0.689,medium
+TKT-00062,I just received my statement and there's a charge for $50 that I don't recognize. What is this for? I need an explanation immediately!,billing,billing,0.845,easy
+TKT-00475,"I'm considering switching to your service, but I have a few questions that aren't covered in your FAQs. Can I talk to someone about specific use cases?",general,general,0.81,medium
+TKT-00489,"Things just aren't working right for me lately. I'm not sure what's going on, but it's impacting my ability to use your service effectively. Please help.",general,billing,0.684,hard
+TKT-00043,I need a copy of my last three invoices for tax purposes. Where can I find them or can you send them to me?,billing,account,0.614,easy
+TKT-00341,"My order #100123 hasn't moved from 'pre-shipment' status in 5 days. Can you check on this, please?",shipping,shipping,0.88,easy
+TKT-00275,"My company's account name needs to be changed from 'Alpha Corp Ltd.' to 'Beta Solutions LLC'. This seems like a basic feature, why isn't there an obvious option for it in settings?",account,account,0.855,medium
+TKT-00133,"My client is reporting that they can't access their shared documents. They're getting a permission denied error, but I've double-checked their sharing settings and everything looks correct on my end. This started happening after I changed their subscription plan from Basic to Pro last week. Is there a known bug with permission propagation after plan changes, or am I missing a technical step?",technical,technical,0.673,hard
+TKT-00353,The carrier marked my package as lost. Can you please initiate an investigation on your end and arrange for a replacement shipment?,shipping,shipping,0.825,easy
+TKT-00419,"I've recently moved abroad. Is your service accessible internationally now, or is it still limited to certain regions?",general,general,0.716,medium
+TKT-00035,"I'm considering cancelling my subscription, but I want to know what the refund policy is if I've already paid for the full year. Also, how do I initiate the cancellation process?",billing,account,0.562,hard
+TKT-00257,"My current plan doesn't seem to include Feature X, but I remember it being advertised as part of the package when I signed up. Can you clarify my plan's features?",account,account,0.738,medium
+TKT-00215,"I'm experiencing persistent issues logging into my account. After entering my credentials, the page just refreshes without logging me in. I've cleared my cache, tried different browsers, and even reset my password multiple times. Is there a wider system issue affecting account logins?",account,account,0.754,hard
+TKT-00412,Could you tell me if there are any significant new features or company announcements planned for the next quarter? Just trying to stay updated.,general,general,0.78,hard
+TKT-00102,"I'm getting an 'Error 500: Internal Server Error' every time I try to save my project. This is urgent, I'm on a deadline!",technical,technical,0.825,easy
+TKT-00424,"I'm getting really frustrated with how slow your website loads sometimes. It feels like I'm constantly waiting for pages to refresh, especially in the afternoons. Is there an issue going on?",general,billing,0.718,hard
+TKT-00004,"I canceled my subscription three days ago, but I haven't received confirmation of my refund yet. What's the status?",billing,billing,0.695,easy
+TKT-00176,System is unresponsive. Cannot click anything. Please help!,technical,technical,0.976,easy
+TKT-00286,"Just checking, what plan am I on right now?",account,account,0.69,easy
+TKT-00305,I accidentally ordered the wrong size shirt (medium instead of large) from order #MN55667. Can I exchange it?,shipping,shipping,0.729,easy
+TKT-00384,"The tracking information for my order #LMN-11223 hasn't updated in three days. Is there a delay, or is the tracking faulty?",shipping,shipping,0.848,medium
+TKT-00150,"When I try to use the search bar, it clears my input after every character I type. It's impossible to search for anything specific! This is making my workflow impossible.",technical,technical,0.802,easy
+TKT-00382,The item I received from order #67890 arrived completely shattered. It looks like the packaging was insufficient. I need a replacement immediately.,shipping,shipping,0.754,easy
+TKT-00067,My credit card was declined. What are my options to make a payment and ensure my account is in good standing?,billing,billing,0.833,easy
+TKT-00159,"I stopped receiving email notifications for new messages in my inbox about two days ago. I've checked my spam folder and all notification settings within my profile, and everything looks correct on my end. What could be the issue?",technical,technical,0.69,medium
+TKT-00027,What are the different payment options available besides credit card?,billing,billing,0.691,easy
+TKT-00170,Your website is down again! I can't access anything!,technical,technical,0.869,easy
+TKT-00194,"I'm trying to connect my new smart device to my account, but after entering the pairing code, it just times out or says 'connection unsuccessful'. I've followed all the instructions, but it won't link.",technical,account,0.693,hard
+TKT-00156,"My data isn't syncing between my desktop and mobile apps. I made several important changes on my desktop an hour ago, and they aren't showing up on my phone. The mobile app seems stuck on an older version of the data.",technical,account,0.632,medium
+TKT-00250,"I want to temporarily pause my subscription for three months, as I won't be using the service. Is that possible instead of cancelling?",account,account,0.902,medium
+TKT-00069,"I've been experiencing issues accessing features on the platform for the past week, and while I understand some downtime, I still see a full charge on my statement. Is there a possibility of a partial credit for the service interruption?",billing,account,0.4,medium
+TKT-00398,"I'd like to know if you offer any expedited shipping options for order #HJK-90101, like overnight or same-day delivery?",shipping,shipping,0.834,easy
+TKT-00200,"I'm experiencing significant lag when editing documents. Typing is delayed by several seconds, and formatting changes take ages to register. It's making collaborative work impossible. My internet connection is stable.",technical,technical,0.876,medium
+TKT-00299,"I can't seem to access any of my past order history. When I click on 'My Orders' in my account, it just shows an empty page or sometimes an error message. I need to review some old purchases for tax purposes. Is this an account issue or a technical problem with the site?",account,billing,0.656,hard
+TKT-00253,I'm worried about the upcoming subscription renewal. I want to ensure it doesn't auto-renew without my explicit approval. How do I turn off auto-renew?,account,account,0.818,medium
+TKT-00411,"I have a feature suggestion: please consider adding a dark mode to your mobile app! It would be much easier on the eyes, especially at night.",general,general,0.722,easy
+TKT-00198,"Is there a way to integrate your service with Google Sheets? I found an old knowledge base article mentioning it, but I can't find the integration option anywhere in my settings. Has it been removed or is it hidden?",technical,technical,0.672,hard
+TKT-00392,What's your policy on international shipping? I'm trying to order to Australia and I'm concerned about customs fees for order #RST-88990.,shipping,shipping,0.666,medium
+TKT-00233,I'd like to pause my subscription for a few months while I'm traveling. Is that possible without canceling?,account,account,0.702,easy
+TKT-00103,The drag-and-drop feature on the dashboard isn't working at all. I can't reorder my tasks. It just highlights them but won't let me move them.,technical,technical,0.728,easy
+TKT-00125,My latest software update seems to have broken the export function. Files are not saving correctly now.,technical,general,0.705,easy
+TKT-00110,"My monthly subscription isn't showing up as active in the app, but I just paid for it yesterday. The payment went through. Is this a system sync issue or something on your end?",technical,billing,0.85,medium
+TKT-00166,"This is ridiculous! I just upgraded my plan last night, and now half the features I used to have are gone, and the new ones aren't even showing up. What did you guys do? My dashboard looks completely broken, and I can't access my advanced analytics anymore. This is not what I paid for!",technical,technical,0.671,medium
+TKT-00369,"Do you ship internationally? I'm trying to place an order from Germany and it's not letting me select my country during checkout, only US states.",shipping,shipping,0.92,medium
+TKT-00355,"I won't be home to receive my package on Tuesday. Does it require a signature upon delivery, or can the carrier leave it at my door?",shipping,shipping,0.688,easy
+TKT-00022,My recent invoice INV-2023-08-15 seems incorrect. The item 'Premium Feature X' should not be on there.,billing,billing,0.77,easy
+TKT-00460,Why is everything so slow lately? This is getting ridiculous.,general,shipping,0.722,hard
+TKT-00324,"The tracking says my package was delivered to my doorstep at 2:00 PM, but I checked and it's not there. I was home all day. Order #1003.",shipping,shipping,0.889,easy
+TKT-00251,I received an email saying my account was suspended. Why was it suspended? I haven't done anything wrong!,account,account,0.726,hard
+TKT-00171,My integration with Zapier seems to have stopped working. It was fine yesterday.,technical,general,0.745,hard
+TKT-00109,I'm trying to log in but it says 'invalid credentials'. I know my password is correct. Is there a technical glitch with the login system? I haven't changed anything.,technical,technical,0.816,medium
+TKT-00362,"The item I received is completely broken. The box was smashed when it got here, and the contents are unusable. I've attached photos.",shipping,shipping,0.755,easy
+TKT-00462,Just wanted to say how impressed I am with your latest update! Keep up the great work!,general,general,0.814,easy
+TKT-00018,I'm trying to use the discount code 'SUMMER20' but it says 'invalid code' when I apply it at checkout. Will I still be charged full price if it doesn't work?,billing,billing,0.884,hard
+TKT-00333,"Do you offer international shipping to Australia? If so, what are the typical shipping costs and customs fees I can expect for an order around $100?",shipping,shipping,0.839,medium
+TKT-00289,I'd like to downgrade my subscription from the Pro plan to the Starter plan at the end of my current billing cycle. How do I initiate this process?,account,billing,0.677,easy
+TKT-00057,"My manager needs to approve all expenditures, and the current invoice format doesn't include the necessary project codes. Can you provide a customized invoice or guide me on how to add this information?",billing,billing,0.792,medium
+TKT-00476,"I need help ASAP! There's a problem, but I can't quite describe it. It's just... everything feels off.",general,billing,0.464,hard
+TKT-00007,"My account auto-renewed today, but I forgot to cancel. Is it possible to get a refund for this charge, as I no longer need the service?",billing,billing,0.797,easy
+TKT-00487,I'm really frustrated with how long it takes to hear back from someone when I submit a ticket. This is not good customer service!,general,general,0.909,easy
+TKT-00338,"My new monitor (Order #1015) arrived today, and the screen has a dead pixel. Is this considered shipping damage, or is it a manufacturing defect? What are my options for a replacement or repair?",shipping,shipping,0.721,hard
+TKT-00259,"Hey, I changed my mind. I downgraded my plan yesterday but now I want to go back to the higher tier. Can you revert the change?",account,account,0.834,medium
+TKT-00126,"I'm trying to integrate your API with my custom CRM, but I keep getting an 'authentication failed' error despite using the correct API key. Can you check my permissions?",technical,technical,0.759,medium
+TKT-00450,I was looking at the different subscription tiers and wanted to know if there's a detailed comparison chart available somewhere? The pricing page is helpful but doesn't fully explain all the nuances between the 'Pro' and 'Business' plans.,general,general,0.939,medium
+TKT-00160,"I've been experiencing intermittent freezes in the application, usually when I'm working with large datasets or using the filter function repeatedly. It doesn't happen every single time, but it's very disruptive and I lose unsaved work. This has been going on for weeks now.",technical,technical,0.711,hard
+TKT-00245,I seem to have forgotten my password and the reset link isn't arriving in my inbox. What should I do?,account,general,0.351,medium
+TKT-00038,"I set up an annual payment plan instead of monthly to get a discount, but I don't see the discount applied on my invoice. Additionally, I can't seem to switch back to monthly in my account settings if I wanted to. Could you help me with this plan discrepancy and clarify my options?",billing,account,0.682,hard
+TKT-00212,"I'm receiving notifications about reaching my storage limit, but I'm on the 'Premium' plan which should have more. Is my account plan displayed correctly?",account,account,0.678,medium
+TKT-00442,What are your operating hours for phone support?,general,general,0.869,easy
+TKT-00371,"I clicked on the tracking link in my email for order #JKL11223, but it just leads to a broken page with a '404 not found' error. Is there an issue with your website or the carrier's site, or is the link just bad?",shipping,general,0.455,hard
+TKT-00162,"I'm absolutely fed up! For the past three days, your platform has been incredibly slow. Every time I try to upload a file, it just hangs, and sometimes I even get a 'server timeout' error. This is severely impacting my workflow, and I need a fix ASAP. It worked perfectly last week!",technical,account,0.571,easy
+TKT-00418,I'm utterly fed up with how opaque your pricing page is. It's impossible to understand what's included in each tier without clicking everywhere. It's a mess!,general,general,0.953,hard
+TKT-00013,"Where can I update my credit card information? My old card expired, and I need to make sure my next payment goes through.",billing,billing,0.693,medium
+TKT-00104,I updated the desktop client today and now none of my custom plugins are loading. They worked perfectly before the update. Is this a known issue?,technical,technical,0.945,easy
+TKT-00099,"Your checkout page crashed right after I entered my payment details, and now I'm not sure if the order went through or if I was charged. My bank app shows a temporary hold but no final transaction. What's going on?",billing,account,0.403,hard
+TKT-00277,"Yo, so I'm trying to switch from the basic monthly plan to the annual premium, but when I hit 'confirm upgrade' it just gives me a super generic error message like 'something went wrong.' I double-checked my card details and they're 100% fine. Is your system down or what? I really want to pay for the annual plan to save money this year.",account,account,0.662,hard
+TKT-00055,"I've been trying to pay for days, and your website just won't process it. It keeps giving me a generic error message, 'Transaction failed'. This is so frustrating, I just want to use the service!",billing,technical,0.378,hard
+TKT-00140,"After installing the latest patch, my custom plugins are no longer recognized by the system. The plugin directory is correct, and they were working perfectly before the update. It seems like the update broke compatibility or changed something in the plugin loading mechanism. This is urgent as these plugins are essential for my workflow.",technical,general,0.826,hard
+TKT-00365,"I accidentally put the wrong apartment number on my order #LMN67890. It should be Apt 3B, not 3A. Can you please correct the shipping address before it ships?",shipping,shipping,0.755,easy
+TKT-00157,"When I enable your browser extension, it completely breaks other elements on websites I visit, specifically preventing me from clicking links or interacting with forms on news sites. This happens consistently in Firefox. Disabling your extension fixes it.",technical,technical,0.914,hard
+TKT-00058,"I received a notification that my free trial is ending soon, but I don't recall entering any payment information. Will I be automatically charged, or do I need to proactively subscribe?",billing,billing,0.837,medium
+TKT-00316,"I need to return this item, but I accidentally threw away the original box. Is that going to be a problem for the return process?",shipping,shipping,0.765,medium
+TKT-00359,I just checked my order confirmation for #603678 and realized the shipping address has an old apartment number. Please update it before it ships!,shipping,shipping,0.679,easy
+TKT-00276,I want to adjust my email notification preferences for new feature announcements and marketing updates. Where can I find those settings?,account,account,0.851,easy
+TKT-00144,My dashboard isn't updating in real-time. The data seems to be stuck from about an hour ago. Is there a setting I'm missing or is the data feed stuck on your end?,technical,technical,0.965,medium
+TKT-00216,I accidentally created a duplicate account under a different email. I'd like to merge the two accounts or at least transfer all my data and close the newer one. What's the best way to handle this?,account,technical,0.549,hard
+TKT-00433,Do you have any publicly available API documentation for developers? I'm exploring potential custom integrations.,general,shipping,0.572,medium
+TKT-00146,"The 'export to CSV' button is greyed out for me, even though I have admin privileges. How do I get my data out? This is really frustrating, I need this report for a meeting today!",technical,technical,0.654,medium
+TKT-00293,"Hey, can you delete my account please? Thanks.",account,billing,0.502,easy
+TKT-00271,"This is ridiculous! I tried to upgrade my plan last night, and the website glitched out. Now it says my payment failed, but my bank shows a pending charge, and my account is still on the old plan. What is going on? I need this upgraded today, it's critical for my workflow!",account,general,0.585,hard
+TKT-00342,"The package arrived today, but the box was severely damaged and the product inside is broken. What should I do?",shipping,shipping,0.885,easy
+TKT-00344,I need to return an item I bought last week. What's your process for returns and do you provide a shipping label?,shipping,shipping,0.815,easy
+TKT-00224,I want to cancel my subscription. I'm worried I'm going to be charged again next month if I don't do it quickly.,account,account,0.788,medium
+TKT-00444,"I'm considering signing up, what makes you different from competitors?",general,general,0.961,easy
+TKT-00085,"I tried to upgrade my plan last week to the 'Pro' tier, but I still see the 'Basic' features and my latest bill reflects the old price. I want to make sure I'm getting what I paid for and that the upgrade actually went through. Was I charged for the upgrade correctly, or is there a mistake?",billing,technical,0.518,hard
+TKT-00336,"I missed my delivery today for order #1013. The courier left a 'sorry we missed you' card, but there are no instructions on how to reschedule. What should I do?",shipping,shipping,0.657,hard
+TKT-00008,I'm looking at my bank statement and there's a charge from your company on [DATE] that I don't recall authorizing. Can you investigate?,billing,billing,0.833,easy
+TKT-00396,I missed a delivery attempt for order #BND-50607 today. How can I reschedule or find out where to pick it up?,shipping,shipping,0.686,easy
+TKT-00340,"My last subscription box for pets, order #1017, arrived almost a week late, and half the treats inside were not suitable for my dog's allergies. Was there an issue with the delivery route or my profile preferences?",shipping,technical,0.578,hard
+TKT-00012,"I received an email about an upcoming charge for my annual plan, but I thought I downgraded to a free plan months ago. Can you check my current subscription status and billing cycle?",billing,billing,0.94,medium
+TKT-00153,"My microphone isn't working within the app. It's enabled in my system settings and works with other apps, but your app isn't picking up any audio when I try to record.",technical,technical,0.806,easy
+TKT-00315,"I placed two separate orders this morning, #DE33445 and #DE33446. Is it possible to combine them into one shipment to save on costs?",shipping,shipping,0.652,medium
+TKT-00346,Is it possible to change the delivery address for order #300789? It hasn't shipped yet and I need to update it urgently.,shipping,shipping,0.86,easy
+TKT-00288,My name on the account is incorrect! It's showing 'John Doe' but it should be 'Jonathan Doe'. I tried to change it in settings but it says I can't. Fix this now!,account,account,0.808,medium
+TKT-00360,"I only received one of the three items I ordered. Was the rest shipped separately, or am I being incorrectly charged for something that didn't ship?",shipping,billing,0.575,hard
+TKT-00101,"My app keeps crashing immediately after opening it on my iPhone. I've tried reinstalling and restarting my phone multiple times. This is incredibly frustrating, I can't get any work done!",technical,technical,0.952,easy
+TKT-00124,I can't log in! It says 'invalid credentials' even though I know my password is correct. I've tried resetting it too.,technical,technical,0.727,easy
+TKT-00095,"I'm considering upgrading to your premium plan, but I want to understand how prorated charges work if I upgrade midway through my billing cycle. Will I be charged the full amount immediately or just the difference for the remaining days until my next cycle starts?",billing,account,0.632,hard
+TKT-00370,"Why is the shipping so incredibly expensive for just one small item? It added almost half the item's cost to my total, which seems excessive and not worth it.",shipping,shipping,0.932,medium
+TKT-00192,"I'm having trouble changing my username in my profile settings. Every time I hit save, it gives me a 'request failed' error without explanation, and my username reverts. It's pretty frustrating.",technical,account,0.854,hard
+TKT-00436,Is there a community forum or user group where I can discuss strategies and tips with other users of your platform?,general,general,0.976,easy
+TKT-00094,"My account says 'Payment Overdue' but I already paid last week! Please check this, I don't want my service cut off!",billing,billing,0.847,medium
+TKT-00406,"This product is a game-changer! I've been telling all my friends about it. Seriously, hats off to your team for creating such a fantastic solution.",general,general,0.89,easy
+TKT-00042,My credit card was charged twice this month. Please investigate and refund the duplicate charge immediately.,billing,billing,0.657,easy
+TKT-00490,I just wanted to send a quick note to say thank you for your excellent service. You guys are the best!,general,general,0.96,easy
+TKT-00287,"Hello, I'm unable to log into my account. I tried the 'forgot password' link multiple times but haven't received an email. My username is [username]. Can you assist?",account,account,0.72,medium
+TKT-00204,"My current plan is 'Starter,' but I'd like to downgrade to 'Free.' Is this possible?",account,account,0.751,easy
+TKT-00049,This is ridiculous! My account shows a pending charge from you guys that I didn't authorize. I want it gone NOW and an explanation!,billing,billing,0.75,medium
+TKT-00317,"Hey, my account says my last order #FG55667 shipped, but I still haven't received a tracking number email. Is there an issue with my email or the shipment itself?",shipping,shipping,0.862,hard
+TKT-00226,"I'm looking to upgrade my account, but I want to understand what features come with the 'Pro' plan compared to what I have now before I commit. Where can I find that info?",account,account,0.957,medium
+TKT-00219,"I want to cancel my premium subscription, but the button to do so is greyed out in my account settings. It says I need to contact support. Why can't I manage my own subscription?",account,billing,0.543,hard
+TKT-00255,I got a notification about a new privacy policy. Do I need to review or update anything in my account settings because of this?,account,billing,0.568,medium
+TKT-00186,"Hello, the data synchronization between your platform and our CRM (HubSpot) stopped working two days ago. New leads aren't pulling through, and I haven't received any error notifications. Can you please look into the integration status?",technical,general,0.578,medium
+TKT-00175,"I am beyond frustrated. Your customer service told me to contact technical support about this, but I'm not even sure if it *is* technical. I've been charged twice for my subscription this month, and when I try to view my invoices, the page just spins endlessly and never loads. I can't even cancel or update my payment info because that page also doesn't load! This is a mess!",technical,technical,0.801,hard
+TKT-00314,My package tracking for #BC11223 has been stuck on 'label created' for three days now. Has it even shipped yet?,shipping,shipping,0.738,medium
+TKT-00145,"I tried to change my plan from Basic to Pro about two hours ago, but the upgrade isn't showing up on my account. My profile still says 'Basic'. I received a confirmation email but the status hasn't changed. Is this a bug or does it take time to process?",technical,technical,0.883,hard
+TKT-00214,"I tried to downgrade my subscription from annual to monthly, but it processed as a cancellation instead. Now I've lost access, and I need my account reactivated immediately under the monthly plan.",account,shipping,0.542,hard
+TKT-00464,I'm having a really hard time understanding how to even get started with your platform. The instructions are not clear at all. This is incredibly frustrating!,general,billing,0.445,hard
+TKT-00131,"When I try to upload files over 100MB, the upload always fails midway through. Is there a file size limit or a server timeout I should know about?",technical,account,0.571,medium
+TKT-00187,"I can't seem to log into my account. It keeps telling me 'Incorrect Password' even though I've reset it multiple times, and the password reset emails are taking forever to arrive, sometimes not at all. This is urgent!",technical,technical,0.753,medium
+TKT-00021,I was charged twice for my subscription this month. Can you please investigate and refund the duplicate charge?,billing,billing,0.801,easy
+TKT-00465,Do you have any plans for future features or product expansions you can share?,general,general,0.828,easy
+TKT-00454,"Need help ASAP, something isn't right here.",general,billing,0.53,hard
+TKT-00413,I found navigating your website quite frustrating today. It felt really clunky and I kept getting lost. Are there any plans for a site redesign soon?,general,general,0.829,medium
+TKT-00308,Is there any way to expedite the shipping for my order #TU22334? I urgently need it by Friday.,shipping,shipping,0.688,easy
+TKT-00059,"The pricing structure on your website is different from what I was quoted by your sales team for the enterprise plan. Which one is correct, and what will I actually be charged?",billing,billing,0.708,medium
+TKT-00312,Can I change the delivery address for order #ZA88990? I realized I put my old address by mistake right after checking out.,shipping,shipping,0.713,medium
+TKT-00482,How does this service actually work? I'm a bit confused after signing up and navigating around.,general,general,0.744,easy
+TKT-00325,"I received the wrong item in my shipment. I ordered a size M blue shirt, but I got a size S red one. Order #1004. How can I get the correct item?",shipping,shipping,0.853,easy
+TKT-00313,What's your policy on international shipping for fragile items like glassware? I'm considering placing a large order.,shipping,shipping,0.664,medium
+TKT-00303,I need to return a jacket from order #HJ00112. How do I get a return label and what's the process?,shipping,shipping,0.724,easy
+TKT-00331,I want to change the delivery frequency of my monthly subscription box. Can I adjust it to every two months instead?,shipping,shipping,0.775,medium
+TKT-00403,I'm a bit confused about your company's core values. Could you direct me to a page that explains your mission and vision in more detail?,general,technical,0.495,easy
+TKT-00019,My credit card was charged for a recurring service I haven't used in over a year! This is totally unacceptable. I need a full refund for all unauthorized charges immediately.,billing,billing,0.904,hard
+TKT-00084,"Hey, I saw a charge for $25.99 on my statement but my plan is only $19.99. What's up with that? Did something change?",billing,billing,0.944,medium
+TKT-00343,"I never received order #200456, even though the tracking says it was delivered yesterday. I checked everywhere.",shipping,shipping,0.664,easy
+TKT-00295,"I received a notification that my subscription was renewed today, but I am absolutely positive I cancelled it last week. Can you please check my account history and see why this happened? I need this sorted out immediately, I do not want this renewal.",account,account,0.722,hard
+TKT-00280,Is it possible to temporarily pause my subscription for a few months instead of cancelling entirely? I'll be away and won't use the service.,account,account,0.917,easy
+TKT-00391,I received an empty package for order #MNO-66778. There's literally nothing inside. This must be some kind of shipping error.,shipping,shipping,0.721,easy
+TKT-00023,I need to update my credit card details for my monthly payment. Where can I do that?,billing,billing,0.654,easy
+TKT-00211,"I want to change my username, but the option seems to be missing from my profile settings. Is this feature unavailable?",account,general,0.699,medium
+TKT-00374,What is your return policy? I'm thinking of buying a few items but I want to know if I can return them easily if they don't fit or aren't what I expect.,shipping,shipping,0.751,medium
+TKT-00458,"I'm having trouble understanding how to best integrate your service with my existing workflow. I've looked at the documentation, but I'm still a bit lost on the recommended setup for a business of my size. Is there a general best practices guide or someone I could talk to for general guidance?",general,account,0.395,hard
+TKT-00474,Is there a public roadmap available for upcoming features or updates?,general,general,0.664,easy
+TKT-00311,"I initiated a return for order #XY66778 over two weeks ago, and the tracking shows it was delivered back to your warehouse, but I still haven't seen my refund.",shipping,account,0.629,medium
+TKT-00495,"Hello, I hope you're having a good day. I had a quick question about your general operating procedures, not specific to my account.",general,general,0.974,easy
+TKT-00164,"Good morning, I've been trying to figure out why my reports aren't showing the latest data from the past two days. I've double-checked my settings and everything appears correct on my end. It's showing an 'incomplete sync' message sometimes, but not always. Is this a known issue, or am I doing something wrong with my data sources? It's crucial for my analysis.",technical,billing,0.6,hard
+TKT-00437,My team is having difficulty understanding the reporting metrics. They aren't clearly defined. Could we get some clarification on what each metric represents?,general,general,0.946,medium
+TKT-00390,"Order #JKL-44556 was supposed to be a surprise gift, but it's been delayed indefinitely. I need to cancel it and get a full refund, this is unacceptable!",shipping,shipping,0.939,hard
+TKT-00266,"I'm trying to change my profile photo but every time I click 'save changes' the page just reloads and nothing happens. This is really annoying, please fix it!",account,account,0.752,medium
+TKT-00111,"The video player buffers constantly even though my internet is fine for everything else. Is there a known issue with your streaming service today, or is it just me?",technical,technical,0.908,medium
+TKT-00417,I'm still a bit unclear on the fundamental purpose of your main product. Could you give me a really high-level explanation of what problem it solves?,general,account,0.356,medium
+TKT-00206,Could you please help me close my account entirely?,account,account,0.961,easy
+TKT-00136,"My account seems to be stuck in a 'pending verification' loop even though I completed all the steps last week. I've re-uploaded my documents three times, and the status never changes. I can't access any features. Is this a system bug, or is there a manual review process that's delayed? This is really frustrating.",technical,technical,0.796,medium
+TKT-00051,"I saw an ad for a 20% discount on your premium plan, but when I signed up, I was charged the full price. Can you apply the discount retroactively or tell me how to get it?",billing,technical,0.607,medium
+TKT-00016,I accidentally signed up for the 'Pro' plan instead of the 'Basic' one last week. Can I switch to 'Basic' and get the difference refunded for this month?,billing,account,0.352,hard
+TKT-00132,"Hey, I've noticed a significant slowdown across the entire platform since the last update. My pages are loading slowly, forms are taking ages to submit, and sometimes I get weird 'gateway timeout' messages. I even checked my internet speed, and it's fine. Could this be related to my account tier, or is there a general performance problem? It's really affecting my workflow, and if it continues, I might have to look elsewhere. I also upgraded my plan last month, could that have triggered something?",technical,technical,0.89,hard
+TKT-00256,I've decided this service isn't for me. Please cancel my account immediately. I don't want any further charges.,account,account,0.725,easy
+TKT-00117,"I need to update my email address, but when I save changes in my profile settings, the page just refreshes without updating anything. It's really annoying.",technical,technical,0.67,hard
+TKT-00473,My experience with your support team last week was exceptional. Just wanted to pass along my gratitude!,general,general,0.719,easy
+TKT-00477,Can you tell me more about the culture of your company? I'm interested in potential career opportunities.,general,technical,0.445,easy
+TKT-00270,I'd like to add another user to my team account. What steps do I need to follow to invite them and grant them access?,account,account,0.947,easy
+TKT-00217,"My company was charged for a new subscription, but we already have an active account. It seems like a new account was created instead of adding a license to our existing one. Can you consolidate this or apply the new charge to our main account?",account,account,0.938,hard
+TKT-00472,"This whole interface is an absolute nightmare! Nothing is intuitive, and I waste so much time just trying to find simple options. What can I do?",general,account,0.565,hard
+TKT-00350,"What are your shipping policies for international orders, specifically to Canada? I'm trying to calculate the total cost.",shipping,shipping,0.95,medium
+TKT-00060,"My payment failed because my card expired, but I've updated it on my profile. However, the system still says I have a past-due amount. Do I need to manually re-initiate the payment, or will it retry automatically?",billing,account,0.351,hard
+TKT-00354,"The electronic device I ordered arrived with a noticeable dent on the casing. It looks like it was dropped during shipping, although it still turns on.",shipping,shipping,0.77,medium
+TKT-00083,My payment just failed and I need to update my card details immediately to avoid service interruption. Where do I do that in my account settings?,billing,account,0.497,medium
+TKT-00130,"I'm having trouble connecting my smart home device to your platform. It keeps failing at the 'discovery' stage. My internet is working fine, and other devices connect.",technical,technical,0.841,medium
+TKT-00468,Can you explain your company's mission and values? I'm doing some research.,general,general,0.741,easy
+TKT-00090,Is there any way to change my billing date to the 15th of each month instead of the 1st?,billing,shipping,0.432,easy
+TKT-00470,Where can I find information about your terms of service and privacy policy? I want to read them thoroughly.,general,general,0.858,easy
+TKT-00375,"I received the wrong size for my t-shirt. I ordered a medium for order #FGH22334, but got a large. It's not damaged, just incorrect.",shipping,technical,0.413,medium
+TKT-00479,I just had a fantastic idea for an improvement to your mobile app! Is there a suggestion box or forum for user input?,general,technical,0.433,easy
+TKT-00152,"I'm trying to set up the API integration with my custom CRM, but I keep getting 'authentication failed' errors despite using the correct API keys and following the documentation exactly. Can someone help me troubleshoot this?",technical,technical,0.805,hard
+TKT-00435,I noticed some discrepancies in your help center article about 'Project Management Best Practices.' Some of the steps seem outdated. Could someone review it?,general,general,0.919,easy
+TKT-00404,What are your operating hours for the upcoming national holiday? I couldn't seem to find this information on your FAQ.,general,technical,0.742,easy
+TKT-00097,I noticed a pending charge on my bank statement that hasn't cleared yet. Can you confirm if this is for my upcoming subscription renewal or something else?,billing,account,0.744,medium
+TKT-00238,I need to change the name displayed on my profile. It's currently showing my nickname instead of my full name.,account,account,0.818,easy
+TKT-00304,My tracking says 'delivered' for order #KL33445 but I never received the package. I've checked everywhere.,shipping,shipping,0.669,easy
+TKT-00254,I'm trying to update my communication preferences but the page keeps loading forever. Is there a bug?,account,account,0.851,hard
+TKT-00332,"I sent a birthday gift to my sister, order #1010, and it's supposed to arrive by Friday for her party. Can you please ensure it gets there on time?",shipping,shipping,0.694,medium
+TKT-00499,"Honestly, I'm at my wit's end with your service. Nothing seems to work right, I'm constantly running into problems, and I feel like I'm wasting my time and money. What is going on?",general,general,0.778,hard
+TKT-00068,"I cancelled my subscription three weeks ago, and yet I just got charged again for the full monthly amount. Why was my cancellation not processed correctly, and when can I expect a refund for this erroneous charge?",billing,billing,0.695,medium
+TKT-00488,"I was reading your terms of service, and I'm a bit unclear about your data retention policy. Can you clarify what happens to my data if I decide to close my account?",general,general,0.747,medium
+TKT-00105,My analytics dashboard isn't displaying any data for the past 24 hours. It just shows 'Loading...' indefinitely. Please check if there's an issue with the data feed.,technical,technical,0.665,easy
+TKT-00228,Can I change my username? I chose a silly one when I signed up and now I regret it.,account,account,0.975,easy
+TKT-00010,"I tried to upgrade my plan last night, but my payment wouldn't go through. It kept giving an error message. What should I do?",billing,billing,0.898,medium
+TKT-00020,"I clicked on the link to download my latest invoice, but the file is corrupted, or it just gives a generic download error. I need this for my tax filing ASAP!",billing,billing,0.699,hard
+TKT-00431,"I'm looking into your different subscription tiers, and I'm confused about the 'Enterprise' plan pricing. It just says 'Contact Sales.' Can you give me a ballpark figure or explain what factors influence the cost?",general,technical,0.709,hard
+TKT-00405,I saw your ad on Instagram and I'm quite intrigued. Can someone give me a brief overview of what your service actually does and who it's for?,general,general,0.828,easy
+TKT-00197,"I'm trying to cancel my subscription through the account portal, but when I click the 'Cancel Subscription' button, nothing happens. The page just refreshes, and my subscription remains active. I need this canceled ASAP.",technical,technical,0.753,hard
+TKT-00195,"Hey, the notification settings on my mobile app keep resetting to default every single day. I've set my preferences repeatedly, but they never stick. It's getting really annoying. Is this a bug?",technical,technical,0.936,hard
+TKT-00337,"When can I expect my pre-ordered limited edition console (Order #1014) to ship? It's now 'early Q4' as stated, but I haven't seen any specific dates.",shipping,shipping,0.852,hard
+TKT-00409,"I'm evaluating several options and yours looks promising, but I'm not entirely clear on what differentiates you from competitors X and Y. Could you elaborate?",general,general,0.94,medium
+TKT-00151,"The application has been incredibly slow today. Pages take forever to load, and actions are delayed by several seconds. Is there an outage or a known performance issue?",technical,shipping,0.81,medium
+TKT-00201,I need to change the email address associated with my account. Can you help me with that?,account,account,0.862,easy
+TKT-00143,"The integration with Slack isn't pushing notifications correctly. I've reconnected it several times and reviewed the settings, but new activities in your platform aren't showing up in my Slack channel.",technical,technical,0.843,easy
+TKT-00348,"My order #401011 was supposed to be delivered today, but the tracking just says 'delivery pending'. Is there a delay?",shipping,shipping,0.655,easy
+TKT-00112,"I tried to upgrade my plan through the app, but it gave an 'Unexpected Error' message after I confirmed the payment. Did the upgrade go through? And why the error?",technical,technical,0.955,medium
+TKT-00252,How do I add a new user to my team account? I need to give access to a colleague.,account,account,0.974,easy
+TKT-00172,"I woke up this morning to find that my entire project workspace is gone! It's showing a blank screen where all my files used to be. There are no error messages, it just looks empty. I absolutely need this data back immediately, this is mission-critical! What happened?!",technical,technical,0.962,easy
+TKT-00441,Just wanted to say I really love your service! Keep up the great work.,general,billing,0.686,easy
+TKT-00363,"I need to return the item from order #XYZ98765. It's not what I expected at all, and I'd like to initiate a return.",shipping,shipping,0.794,easy
+TKT-00443,Can you tell me more about feature Z?,general,general,0.836,easy
+TKT-00453,"I've been a loyal customer for years, but lately, I feel like the quality has really slipped. The performance isn't what it used to be, and I'm honestly considering switching providers. I just wanted to express my frustration.",general,technical,0.576,hard
+TKT-00047,My app isn't working after I updated my payment method. It keeps saying 'payment failed' even though I just updated it. Can you help me fix this?,billing,billing,0.91,medium
+TKT-00386,"My order #PQR-00112 arrived, but one item is missing and another is the wrong size. How can I get the correct items sent out?",shipping,shipping,0.942,medium
+TKT-00196,"The performance of the mobile app has been abysmal lately. It's super slow to load, freezes constantly, and sometimes just crashes when I try to open a new section. My internet is fine, and my phone is up to date.",technical,billing,0.733,hard
+TKT-00491,What are some tips for getting the most out of your platform? I feel like I'm not using it to its full potential.,general,account,0.522,medium
+TKT-00074,"Hey, I thought my free trial was for 30 days, but I got charged after 15. What's up with that? Did I misread something?",billing,billing,0.834,medium
+TKT-00445,Is there a way to suggest new features?,general,general,0.965,easy
+TKT-00173,Is the new update supposed to remove the dark mode option? Mine's gone.,technical,technical,0.973,medium
+TKT-00139,"The search function within the application is returning irrelevant results or no results at all for keywords that I know exist in my documents. It feels like the index isn't updating correctly or the search algorithm is broken. For example, if I search 'quarterly report Q1', it finds nothing, but I can manually navigate to the file.",technical,shipping,0.848,hard
+TKT-00323,I need to return an item I purchased last week. It's unopened. Could you please provide instructions on how to start the return process?,shipping,shipping,0.745,easy
+TKT-00141,The app crashes every time I try to upload a photo. I'm on iOS 17.4 and the latest version of your app. It's really frustrating when I'm trying to share something important.,technical,technical,0.667,easy
+TKT-00232,My profile picture isn't showing up correctly after I updated it yesterday. It just shows a broken image icon. What gives?,account,account,0.657,medium
+TKT-00001,"I've been charged $75 on my credit card this month, but I don't recognize this transaction. Can you please explain what it's for?",billing,billing,0.739,easy
+TKT-00351,Can I arrange to pick up my order from your local warehouse or store instead of having it delivered to my home address?,shipping,shipping,0.81,easy
+TKT-00283,"Hey guys, I'm thinking about upgrading my plan from Basic to Premium. Can you tell me what the steps are or just do it for me if possible? Lemme know!",account,account,0.763,easy
+TKT-00248,"My account shows I'm on the 'Basic' plan, but I remember signing up for 'Premium'. Can you check what's going on?",account,account,0.833,medium
+TKT-00449,"Good morning, I'm trying to understand the full scope of your data retention policy. I've read the FAQ but it's a little unclear on how long user-generated content is stored after an account is closed. Could you provide more detailed information on this matter?",general,general,0.732,medium
+TKT-00169,"I've been trying to export my data as a CSV for the past hour, but every time I click the export button, nothing happens. No file downloads, no error message, just... nothing. I've refreshed the page and tried a different browser. Can you please look into this? It's preventing me from using my data in other tools.",technical,technical,0.752,medium
+TKT-00242,"I'm trying to cancel my subscription but I can't find the option anywhere on the site. Please help, I don't want to be charged next month!",account,billing,0.399,medium
+TKT-00415,I just wanted to drop a quick note to say thank you to your support team. Every interaction I've had has been incredibly helpful and pleasant.,general,general,0.717,easy
+TKT-00258,I need to permanently delete my account and all associated data. How do I initiate this process?,account,account,0.704,easy
+TKT-00263,"Hey, I wanna upgrade my plan to the Pro version. How do I do that? I'm currently on the Basic plan and need more features.",account,account,0.876,easy
+TKT-00267,Just want to change my primary email address to a new one. What's the process for that?,account,account,0.695,easy
+TKT-00032,"My recurring payment failed last night. I've updated my card, but it still shows as 'overdue' and I can't access my features. Will it retry automatically or do I need to manually trigger it?",billing,billing,0.724,medium
+TKT-00320,"I requested a return for a faulty product from order #LM11223, but now I'm being told I have to pay for return shipping. Your website clearly states returns for defective items are free. What's going on?",shipping,shipping,0.662,hard
+TKT-00106,I can't connect my Zapier integration. It keeps giving me an 'authentication failed' message even though my credentials are 100% correct. I've tried re-entering them several times.,technical,technical,0.773,easy
+TKT-00065,"I'd like to inquire about the possibility of a refund for my last month's subscription, as I didn't utilize the service much due to personal reasons.",billing,billing,0.699,easy
+TKT-00193,"The usage reports for my account seem to be wildly inaccurate. The numbers are much lower than our actual activity, leading to incorrect billing forecasts. Is there a bug in the reporting logic or data collection?",technical,account,0.616,hard
+TKT-00438,"I'm a long-time user and I'm quite happy overall. However, I have a strong opinion about the new commenting system and I think it could be improved by adding threaded replies. Just thought I'd share.",general,technical,0.525,easy
+TKT-00208,"My subscription says it renewed, but I thought I had paused it. Can you check my account status and billing date?",account,account,0.754,medium
+TKT-00072,"I recently upgraded my plan from Basic to Pro, and while I see the new features, the charge on my card reflects the old plan's price plus an additional fee I don't recognize. Could you clarify the charges and ensure my billing is correct going forward?",billing,billing,0.937,medium
+TKT-00262,I need to cancel my subscription IMMEDIATELY. I'm no longer using your service and wish to stop all recurring charges.,account,technical,0.375,easy
+TKT-00461,I'm new here and just wanted a quick rundown of what your company offers. Could you point me to some general information?,general,general,0.795,easy
+TKT-00335,"I submitted a return request for order #1012 through my account portal, but I don't see any updates on its status. Is it processing correctly, or do I need to print a label?",shipping,shipping,0.841,hard
+TKT-00017,"My order [ORDER_NUMBER] arrived damaged, and I've already submitted a return request. When can I expect to see the refund processed back to my card?",billing,shipping,0.687,hard
+TKT-00050,Can you tell me how your billing cycle works? I'm a bit confused about when I'll be charged next and how pro-rata charges are handled when upgrading my plan.,billing,account,0.628,medium
+TKT-00088,"So, I canceled my subscription like a week ago, maybe even ten days, but I just got an email saying my next payment is due. Is it going to charge me again? I thought canceling meant no more charges after the current cycle.",billing,billing,0.877,medium
+TKT-00052,I'm having trouble understanding my most recent bill. There's a line item for 'Premium Support Add-on' that I don't recall signing up for. Could you clarify what this is and if it can be removed?,billing,shipping,0.363,medium
+TKT-00235,How do I add a new user to my team account? I need to invite a new colleague.,account,account,0.709,easy
+TKT-00274,I forgot my password and can't log in. I need a password reset link sent to my email ASAP!,account,billing,0.571,easy
+TKT-00492,I find your pricing tiers a bit confusing. It's hard to compare them effectively. Maybe a clearer breakdown would be helpful for potential customers trying to choose a plan.,general,technical,0.497,hard
+TKT-00134,"For the past two days, your mobile app has been consuming an excessive amount of my phone's battery. I haven't changed my usage patterns, and it's showing up as the top battery drainer in my phone settings. I'm on iOS 17.2 with the latest version of your app. This wasn't an issue before, but it's making my phone die halfway through the day. Please advise ASAP, as I rely heavily on the app.",technical,technical,0.934,hard
+TKT-00178,My notifications stopped working after the last update. Is this a known bug?,technical,technical,0.758,easy
+TKT-00154,I can't find where to reset my password. Every link I click for 'forgot password' just refreshes the current page or leads me back to the login screen without an option to reset. Am I doing something wrong or is the link broken?,technical,technical,0.795,medium
+TKT-00388,My package for order #VWX-77889 was left out in the rain and the box is completely soaked. I'm worried about the contents. What should I do?,shipping,shipping,0.946,easy
+TKT-00225,My login isn't working at all. I tried resetting my password like 5 times but nothing seems to happen when I click the link in the email. Is your system down or something?,account,billing,0.481,hard
+TKT-00296,"Good morning, I'm trying to find out what benefits are included with my current 'Gold' membership plan. Can you point me to where I can view these details in my account?",account,account,0.691,easy
+TKT-00471,I have a general question about your business model. How do you generate revenue?,general,general,0.88,easy
+TKT-00213,I need to add a secondary administrator to my account. How can I manage user roles?,account,account,0.869,medium
+TKT-00054,"I'm trying to change my subscription plan, but it's telling me I have an outstanding balance. I don't think I do. Can you check my payment history and resolve this so I can upgrade?",billing,billing,0.711,hard
+TKT-00234,"My account shows I'm on the Free plan, but I distinctly remember signing up for a trial of the Premium plan last week. Did something go wrong with my signup, or is there a mistake?",account,account,0.916,hard
+TKT-00500,Can you recommend any resources or tutorials for new users? I'm feeling a bit lost trying to figure everything out on my own.,general,general,0.695,easy
+TKT-00203,I want to cancel my monthly subscription. Please let me know the steps.,account,account,0.887,easy
+TKT-00309,"I paid for express shipping on order #VW44556, but it's taking longer than standard. Can I get a refund for the shipping cost?",shipping,shipping,0.69,medium
+TKT-00080,"The payment portal on your website is completely broken. I've tried multiple times over the past two days to pay my outstanding bill, and it keeps failing with a generic error. Now I'm worried about late fees. Please fix this immediately so I can pay, and ensure I won't be penalized!",billing,account,0.698,hard
+TKT-00357,Is it possible to upgrade the shipping for my order #502345 to overnight delivery? I really need it by Friday.,shipping,shipping,0.974,easy
+TKT-00368,"Hello, I haven't received my order #UVW98765 and the tracking shows it was delivered to my porch two days ago, but I can't find it anywhere. Could you please help investigate this potential lost package?",shipping,technical,0.711,medium
+TKT-00366,"I returned order #GHI54321 last week, and the tracking confirms it was delivered back to you on Tuesday. I still haven't received my refund. When can I expect it to be processed?",shipping,shipping,0.719,medium
+TKT-00237,I'm having trouble logging in after changing my payment method yesterday. Did that somehow mess up my account credentials or security settings?,account,account,0.976,hard
+TKT-00377,"Could you please confirm the estimated delivery date for order #STU77889? The website shows a range of next Tuesday to Friday, and I need a more precise idea.",shipping,shipping,0.748,easy
+TKT-00086,I'd like to request a refund for my recent purchase made on October 1st. I no longer need the service and would appreciate assistance with this.,billing,billing,0.713,medium
+TKT-00268,"Good morning, I'm evaluating your services for my small business and am interested in the enterprise tier. I'd like to understand the full features included in the Enterprise plan compared to the Business plan, and if there are any current promotions for new annual subscribers. Also, what's the process for migrating my existing data if I decide to upgrade?",account,account,0.763,hard
+TKT-00005,This is ridiculous! Why was I charged twice for my premium account this month? I demand an explanation and a reversal of one charge immediately!,billing,billing,0.757,easy
+TKT-00326,My new coffee maker is missing the carafe. It wasn't in the box. Can you send me the missing part? Order #1005.,shipping,general,0.73,easy
+TKT-00029,I'm having trouble applying a discount code during checkout. It keeps saying 'invalid code' but it's supposed to be active until tomorrow. Is this a system error or a problem with my account?,billing,account,0.443,medium
+TKT-00373,"I placed two separate orders within an hour of each other (Order #MNO55667 and #PQR88990). Can you combine them into one shipment to save on shipping costs, and ideally combine the invoice too?",shipping,shipping,0.777,hard
+TKT-00427,I just signed up and I'm a bit overwhelmed. Where should I start? Any beginner tutorials or guides you recommend?,general,general,0.828,easy
+TKT-00046,Why was I charged an international transaction fee? I thought your service was local and didn't expect this additional cost.,billing,billing,0.839,easy
+TKT-00319,"The shipping cost for this tiny item (order #JK99001) seems ridiculously high. Is there a cheaper option, or is this a glitch in your system calculation?",shipping,shipping,0.74,hard
+TKT-00395,"Can I add specific delivery instructions for order #FGH-30405, like 'leave by the back door'?",shipping,shipping,0.702,easy
+TKT-00149,I'm having trouble connecting to your servers. The app just shows a spinning wheel and never loads my content. My internet is working fine for all other applications.,technical,general,0.557,medium
+TKT-00229,I received a notification that my plan is expiring soon. How can I renew it so I don't lose access?,account,account,0.827,medium
+TKT-00003,Could you please send me a copy of my invoice for the last quarter? I need it for my records.,billing,technical,0.498,easy
+TKT-00291,This is absolutely unacceptable! My subscription plan changed from Premium to Basic WITHOUT MY PERMISSION! I was still paying for Premium and suddenly I don't have the features. Why did this happen and how do I get my Premium plan back immediately? I expect a full explanation!,account,billing,0.364,hard
+TKT-00078,"I returned an item last month because it was damaged during shipping, and I still haven't received my refund. This is ridiculous; I expect my money back immediately for the damaged goods!",billing,general,0.516,hard
+TKT-00037,My payment keeps failing even though I've tried multiple cards and confirmed funds. The error message is just 'Payment processing failed' with no details. Is your payment gateway down or is there an issue with my account specifically?,billing,general,0.511,hard
+TKT-00087,REFUND MY MONEY NOW!,billing,billing,0.799,easy
+TKT-00322,"My recent order, #1002, arrived completely shattered! The vase I ordered is in pieces. This is unacceptable. I need a replacement immediately or a full refund.",shipping,shipping,0.676,easy
+TKT-00434,I'm trying to decide between your product and a competitor's. Can you highlight your key differentiators and why I should choose you?,general,general,0.929,medium
+TKT-00222,How do I change my subscription plan from Basic to Premium? I've been looking around in the settings but can't find it.,account,account,0.951,easy
+TKT-00024,Why was my payment declined? My card has sufficient funds.,billing,billing,0.7,easy
+TKT-00264,Why can't I change my username? It's been stuck like this for ages and I really need to update it!,account,account,0.922,easy
+TKT-00485,Could you tell me what your business hours are for customer support? I need to know when I can reach someone live.,general,general,0.653,easy
+TKT-00318,"I got a notification that my package for order #HI77889 was delivered, but it was signed for by 'J. Smith' and I don't know anyone by that name at my address. I live alone.",shipping,account,0.368,hard
+TKT-00122,I'm getting an 'Error 404: Page not found' when trying to access my dashboard. Can someone please help?,technical,technical,0.691,easy
+TKT-00430,The new design of the user profile section is really clunky. I preferred the old layout; it was much more intuitive. Please consider reverting or offering an option to switch.,general,general,0.805,medium
+TKT-00148,"Something is seriously wrong with my account. I can't click on anything, and the page is unresponsive. It just keeps loading indefinitely. I'm locked out!",technical,billing,0.643,hard
+TKT-00269,"My account shows I'm on the Free plan, but I paid for the Premium plan last week! This is an error, please rectify my plan status immediately!",account,account,0.964,medium
+TKT-00279,My account was unexpectedly deactivated and I haven't received any communication about why. I need access to my data immediately for a client project. Can you reactivate it?,account,account,0.926,medium
+TKT-00009,"My subscription was supposed to end last month, but I just got a notification of a charge for the current month. Is this a system glitch or was my cancellation not processed correctly?",billing,billing,0.968,medium
+TKT-00089,The payment portal keeps giving me an error 'Transaction failed: Invalid card details' even though my card is perfectly fine and works everywhere else. I can't pay my bill and this is urgent!,billing,general,0.451,hard
+TKT-00496,"I really like [feature X], but sometimes it's really slow to load. Also, it would be amazing if it could integrate with [another service]. Just some thoughts for improvement.",general,general,0.855,hard
+TKT-00185,"My files are failing to upload. I'm getting a generic 'upload failed' message, even for small files under the size limit. This has never happened before.",technical,technical,0.762,easy
+TKT-00429,I heard you guys had a recent webinar about advanced analytics. Is there a recording available somewhere I can watch? I missed the live session.,general,general,0.836,easy
+TKT-00480,I have a complex issue that I can't explain via text. I really need to speak to someone directly about it.,general,general,0.809,hard
+TKT-00236,I'm getting too many email notifications from your service. How can I manage my preferences to reduce the frequency?,account,shipping,0.418,medium
+TKT-00486,Are there any plans to expand your service to other countries in the near future? I have friends who would love to use it.,general,general,0.705,medium
+TKT-00301,"My order #OS12345 hasn't arrived yet, and the tracking hasn't updated in 5 days. Can you tell me what's going on?",shipping,shipping,0.716,easy
+TKT-00246,Is my subscription still active? I thought I renewed it last week but I haven't received a confirmation email.,account,account,0.853,medium
+TKT-00478,"The notification sounds are a bit annoying, and I can't find an option to turn them off. Is this a setting I'm missing, or could this be a future customization?",general,general,0.77,medium
+TKT-00128,"My dashboard data isn't refreshing. It's showing information from yesterday, even though I've performed actions today. Is there a sync issue or something?",technical,technical,0.933,medium
+TKT-00330,"The estimated delivery for order #1009 was 3-5 business days, and it's now been 8 business days. Can you tell me what's causing the delay?",shipping,shipping,0.848,medium
+TKT-00483,I'm finding the search function on your website a bit clunky. It doesn't always show relevant results. Can this be improved?,general,account,0.672,medium
+TKT-00061,Could you please provide a copy of my last two invoices? I need them for my records.,billing,billing,0.898,easy
+TKT-00420,"Could you provide a concise comparison table or summary of the key differences between your basic, professional, and enterprise plans? I'm having trouble distinguishing them.",general,billing,0.462,hard
+TKT-00290,"Yo, I wanna change my payment method for my subscription. Where can I do that? Is it in my account settings or somewhere else?",account,account,0.945,medium
+TKT-00306,When can I expect my order #PQ77889 to ship? It's been pending for almost a week now.,shipping,shipping,0.955,easy
+TKT-00030,I requested a refund for product A five days ago. The status online still shows 'pending'. When can I expect to see the money back in my account?,billing,billing,0.96,medium
+TKT-00191,"My dashboard shows my subscription expires next week, but I just renewed for a full year. I also noticed some of the premium features I should have are missing. Could this be a display bug or an issue with my renewal processing?",technical,technical,0.777,hard
+TKT-00207,I need to update my name on my profile. Where can I do this?,account,account,0.929,easy
+TKT-00298,Please update my contact phone number to 555-123-4567.,account,account,0.776,easy
+TKT-00118,"I accidentally deleted some crucial data from my project. Is there any way to restore it? Also, the 'undo' button isn't working at all, which is super frustrating.",technical,billing,0.757,hard
+TKT-00180,"My entire network integration just failed, showing 'API Limit Exceeded' error. This is a production system!",technical,technical,0.936,easy
+TKT-00302,"The package for order #FG67890 was completely crushed upon arrival, and the item inside is broken. This is unacceptable!",shipping,shipping,0.752,easy
+TKT-00227,I forgot my password and can't log in. Can you help me reset it immediately?,account,account,0.835,easy
+TKT-00307,"I received a blue widget, but I ordered a red widget in order #RS99001. This is the wrong product.",shipping,shipping,0.877,easy
+TKT-00158,URGENT! I'm getting a 'Database Connection Failed' error when I try to log in. My entire team is locked out and we can't access critical information. Please fix this NOW!,technical,technical,0.838,easy
+TKT-00494,I'm always concerned about online security. What general measures do you have in place to protect my information and ensure data safety?,general,general,0.934,medium
+TKT-00426,Can you tell me more about your company's mission and values? I'm interested in learning about the people behind the product.,general,general,0.901,easy
+TKT-00189,"After upgrading to the Pro plan, I'm still unable to access certain premium features. For instance, the advanced project management tools are greyed out, and the system prompts me to upgrade again, despite my account showing I'm on Pro.",technical,technical,0.834,medium
+TKT-00002,My payment for the monthly subscription failed yesterday. I need to update my card details urgently so my service isn't interrupted.,billing,billing,0.693,easy
+TKT-00188,"The live chat widget on our website frequently goes offline or becomes unresponsive for our customers. We've checked our internet connection, and everything else seems fine. Is there an issue with the widget's server connection?",technical,technical,0.901,medium
+TKT-00334,"Just wanted to give feedback: the packaging for my last order, #1011, was pretty flimsy. Luckily nothing broke, but it could have been better.",shipping,shipping,0.765,medium
+TKT-00329,"Why was I charged $15 for shipping on my order #1008? Your website clearly states 'free shipping on all orders over $50,' and my order was $75!",shipping,shipping,0.764,medium
+TKT-00048,"I just got an email saying my payment was declined. What's going on? Everything was fine last month, and now I can't access my features.",billing,billing,0.873,medium
+TKT-00356,"I'm trying to print the return label you emailed me, but the PDF is corrupted and won't open. Can you resend it or provide an alternative?",shipping,shipping,0.738,medium
+TKT-00167,My video calls keep freezing randomly on your app. Any ideas why this is happening?,technical,technical,0.696,easy
+TKT-00071,"I was enrolled in the annual plan, but I'm being billed monthly. This isn't what I agreed to! Fix my billing cycle immediately!",billing,shipping,0.747,medium
+TKT-00423,I'm trying to understand how your tool can help me manage my team's projects. The explainer video was a bit fast. Can someone give me a more detailed overview or point me to a better resource?,general,general,0.79,easy
+TKT-00179,"Okay so like, I got a new phone, right? And I downloaded your app, logged in, everything's cool. But none of my old saved drafts are showing up. I used to have like 5-6 drafts on my old phone. Are they just gone forever? It's really annoying 'cause I had some important stuff there. Is there a sync setting or something I'm missing, or is this just how it is?",technical,technical,0.67,hard
+TKT-00260,My company needs to change the primary administrator for our organizational account. What's the procedure for transferring ownership?,account,account,0.913,medium
+TKT-00174,I'm receiving a 'database connection error' every time I try to save my work. Could you please investigate?,technical,account,0.582,easy
+TKT-00416,I'm thinking of becoming an affiliate and promoting your product. Do you have any ready-made marketing collateral or introductory summaries I could use?,general,technical,0.515,medium
+TKT-00455,Can I leave a review somewhere?,general,billing,0.46,easy
+TKT-00292,Can I pause my subscription for a few months instead of canceling entirely?,account,account,0.813,easy
+TKT-00075,"I tried to downgrade my subscription last week because I'm not using the premium features, but the website gave me an error. Now I see I've been charged for another month of the higher tier! This is completely unacceptable. I want a refund for this month and confirmation that my plan has been downgraded.",billing,shipping,0.381,hard
+TKT-00147,Your website isn't displaying correctly in Chrome (version 120.0.6099.71). All the images are broken and buttons are misaligned. It works fine when I open it in Firefox. Please look into this.,technical,technical,0.713,easy
+TKT-00123,The video player isn't loading on your website. It just shows a black screen. Is there a known issue?,technical,technical,0.69,easy
+TKT-00394,"I need to dispute a shipping charge on my recent return for order #YZA-10203. I believe the item was defective, so I shouldn't pay for return shipping.",shipping,shipping,0.811,hard
+TKT-00484,"Have you ever considered adding a dark mode to your app? My eyes would really appreciate it, especially late at night. It's a popular feature on many apps now.",general,general,0.931,hard
+TKT-00209,I'm trying to log in but it says my account is suspended. Why is this happening?,account,account,0.877,medium
+TKT-00399,I never received order #TUV-20304 from last month. I've waited long enough and need a full refund for the purchase price AND shipping costs.,shipping,shipping,0.671,hard
+TKT-00081,Could you please send me a copy of my last invoice?,billing,billing,0.714,easy
+TKT-00205,I've forgotten my password and the reset link isn't working for me. What should I do?,account,general,0.597,easy
+TKT-00282,PASSWORD RESET NOT WORKING! I NEED TO ACCESS MY ACCOUNT ASAP!,account,billing,0.66,medium
+TKT-00064,"Hey, just saw a charge for 'Premium Service' but I thought I was on the basic plan. Can you check that out for me?",billing,billing,0.901,easy
+TKT-00221,I need to update my email address associated with my account. The current one is old and I can't receive notifications.,account,account,0.773,easy
+TKT-00281,"Hi, I'd like to update the email address associated with my account. My current email is old@example.com and I want to change it to new@example.com. Thanks!",account,account,0.934,easy
+TKT-00393,"My order #QWE-00112 was supposedly delivered, but I checked everywhere and it's not here. The proof of delivery shows a different doorstep. This is a nightmare!",shipping,account,0.585,hard
+TKT-00385,"I was charged for express shipping on order #GHI-33445, but it's now two days late. I need a refund for the shipping fee.",shipping,general,0.596,medium
+TKT-00452,What's going on with your service today?,general,technical,0.735,hard
+TKT-00210,"I upgraded my plan yesterday, but I still don't see the new features. Has my upgrade been processed correctly on my account?",account,account,0.658,medium
+TKT-00457,"Hello, I noticed you have several new features listed on your roadmap. Could you give me an estimated timeline for when Feature X is expected to be released? It would be really helpful for my planning.",general,billing,0.476,medium
+TKT-00190,Is the service down? I can't access any part of the application. It just loads indefinitely or displays a blank screen. This started about 15 minutes ago. Please advise.,technical,technical,0.654,medium
+TKT-00421,"Hey, just wanted to send some positive feedback! I've been using your service for a few months now and I'm really impressed with the new dashboard update. It's much cleaner and easier to navigate. Keep up the great work!",general,general,0.9,easy
+TKT-00467,The website seems a bit sluggish today. Is there some maintenance happening or an outage I should be aware of?,general,billing,0.694,medium
+TKT-00408,What's the long-term strategic direction for your company? I'm an investor and keen to understand the future roadmap beyond immediate product updates.,general,general,0.977,medium
+TKT-00115,"I just signed up, but I can't seem to find where to start. The 'getting started' guide link on the dashboard is returning a 404 error. This is a bad first impression.",technical,technical,0.704,hard
+TKT-00028,"My bill is much higher than expected. I thought I was on the basic plan, but it looks like I'm being charged for premium features. Could you clarify my current plan and associated costs?",billing,billing,0.946,medium
+TKT-00107,The export to PDF function isn't working. It just hangs and never completes the file. I need to send this report to a client ASAP.,technical,technical,0.801,easy
+TKT-00463,My friend mentioned a loyalty program. How can I learn more about it and if I'm eligible?,general,technical,0.513,medium
+TKT-00014,"My free trial is about to end, and I don't want to be charged. How do I ensure my subscription doesn't auto-convert to a paid plan?",billing,billing,0.833,medium
+TKT-00165,URGENT: Can't log in! Getting 'authentication failed' even with correct password. Need access now!,technical,technical,0.827,easy
+TKT-00383,I'd like to return a shirt from my recent purchase. What's the process for getting a return label for order #ABC-98765?,shipping,shipping,0.793,easy
+TKT-00379,"Hey, my package for order #VWX01010 says delivered but it's totally not here. Like, I checked everywhere around the house and with neighbors. Any ideas what might have happened?",shipping,shipping,0.8,medium
+TKT-00184,The new feature you rolled out isn't working at all for me. The 'generate report' button just spins indefinitely and never produces anything. It's really holding up my workflow.,technical,technical,0.95,easy
+TKT-00006,I want to know what your pricing plans are for small businesses. Do you have a comparison chart or can you list them out?,billing,account,0.417,easy
+TKT-00041,"I received an invoice for $50, but I thought my monthly plan was $30. Can you please check this charge?",billing,account,0.555,easy
+TKT-00163,"Hey, I can't seem to connect my new smart device to your platform. Is there something I'm missing in the setup process, or is the integration broken?",technical,technical,0.709,medium
+TKT-00096,This automatic renewal charge is a scam! Cancel it and refund!,billing,billing,0.926,easy
+TKT-00183,My webcam isn't being recognized by your video conferencing software. It works perfectly with other applications on my system. I've already checked privacy settings and drivers.,technical,technical,0.678,easy
+TKT-00011,"I'm having trouble accessing my billing history on your website. Every time I click the link, the page just refreshes or shows a blank screen. Is something wrong with the site?",billing,billing,0.918,medium
+TKT-00310,"The delivery driver just left my package out in the pouring rain without ringing the bell, and now everything is soaked. This is outrageous!",shipping,shipping,0.77,medium
+TKT-00300,Is there a way to add another user to my team account?,account,billing,0.5,easy
+TKT-00025,Can I get a copy of all my invoices from the last year?,billing,billing,0.8,easy
+TKT-00045,I'd like to cancel my subscription and request a refund for the unused portion of the current month. My account ID is 12345.,billing,billing,0.749,easy
+TKT-00446,"Honestly, I'm really disappointed with the recent update. It feels clunky and a lot less intuitive than before. This isn't a bug report, just feedback that the user experience has gone downhill.",general,billing,0.565,easy
+TKT-00177,"Hello, I'm trying to use the new analytics dashboard, but the filters don't seem to be applying correctly. When I select a date range, the data doesn't change, or it shows an irrelevant range. Am I doing something wrong, or is there an issue with the feature itself? I've followed the tutorial videos precisely.",technical,general,0.598,medium
+TKT-00040,"My company policy changed, and now we need all our invoices to include a specific PO number and also show the VAT breakdown more clearly. Can this be set up globally for future billing for our account, or do I need to submit it with each payment?",billing,account,0.712,hard
+TKT-00400,What are your holiday return deadlines? I want to make sure I can return this item from order #WQP-40506 if it doesn't fit after Christmas.,shipping,shipping,0.834,medium
+TKT-00142,I keep getting an 'Error Code 500' when trying to submit my form. What does this mean and how can I fix it? I've tried refreshing the page multiple times.,technical,technical,0.724,easy
+TKT-00401,I absolutely love the new user interface. It's so clean and intuitive! Just wanted to send some positive feedback.,general,general,0.679,easy
+TKT-00339,I accidentally had my package (Order #1016) shipped to my old address because I forgot to update it. Is there any way to redirect the shipment to my current address or get a new one sent?,shipping,technical,0.636,hard
+TKT-00202,How do I upgrade my subscription to the Pro tier?,account,account,0.847,easy
+TKT-00239,"What happens to my data if I decide to close my account? Do you store it indefinitely, or is it permanently deleted?",account,account,0.933,medium
+TKT-00265,"Hi, I just saw a charge for the annual premium plan, but I specifically remember downgrading to the basic plan last month. Can you check my account status and if possible, process a refund for the premium charge and switch me to basic?",account,technical,0.721,medium
+TKT-00077,"I'm reviewing my spending and noticed a recurring charge that I can't place. It's for your service, but I don't recall signing up for anything beyond the free tier. Could you investigate and tell me what this charge pertains to, and if possible, cancel it and issue a refund?",billing,billing,0.897,hard
+TKT-00036,There's an error when I try to view my past invoices on the portal. It just shows a blank page and a '500 internal server error'. I need to access them for tax purposes ASAP.,billing,billing,0.852,hard
+TKT-00092,"I returned an item last month, order #XYZ123, and I still haven't received my refund. The tracking shows it was delivered back to you two weeks ago. When will I get my money back? This is ridiculous!",billing,billing,0.783,hard
+TKT-00070,"Hey, my bill seems higher than usual this month, any idea why? I haven't changed my usage.",billing,billing,0.878,medium
+TKT-00278,How do I remove a team member from my account? We no longer work with them and I need to revoke their access.,account,account,0.693,easy
+TKT-00034,"My subscription was supposed to auto-renew last night, but it seems to have been suspended. I received an email saying there was an issue with payment. I've checked my card details, and they are correct. Is there a technical glitch preventing the payment, or something else preventing my account from being active?",billing,billing,0.916,hard
+TKT-00135,"I'm getting an inexplicable JSON parsing error when calling your data export API endpoint, even though the documentation states the output should be valid JSON. I'm using the exact same parameters as described. Could there be an issue with character encoding or a recent change to the API response format that isn't reflected in the docs? This is holding up a major report.",technical,shipping,0.798,hard
+TKT-00015,"I can't even log in to view my current bill! I keep getting an 'authentication failed' error. This is so frustrating, I just want to see what I owe.",billing,account,0.372,hard
+TKT-00367,This is ridiculous! My order #RST00112 is now a week late and I specifically needed it for a gift this past weekend. What is going on with your shipping? I'm incredibly frustrated!,shipping,shipping,0.724,medium
+TKT-00414,"As a new user, I'm finding the initial setup a bit overwhelming. Do you have any 'best practices' guides or videos for beginners to get started smoothly?",general,general,0.921,easy
+TKT-00285,Could you please cancel my subscription? I've enjoyed the service but no longer need it. Thank you.,account,account,0.72,easy
+TKT-00181,"The app crashes consistently every time I try to access the analytics dashboard. I've reinstalled it, cleared cache, but the problem persists. This started happening after the last update.",technical,technical,0.835,easy
+TKT-00161,"My app keeps crashing immediately after I open it. I've tried reinstalling, but it didn't help. Please assist.",technical,technical,0.678,easy
+TKT-00116,"My credit card was charged twice for the last invoice, and when I tried to look at my invoices, the page just gave a database error. What's going on? I need this fixed!",technical,technical,0.72,hard
+TKT-00223,I want to delete my account completely. Please provide the steps or delete it for me.,account,general,0.748,easy
+TKT-00121,"My app keeps crashing every time I try to open a PDF. This is ridiculous, fix it!",technical,technical,0.771,easy
+TKT-00327,I made a mistake in my shipping address for order #1006. It's still pending shipment. Can you please update it from '123 Main St' to '456 Oak Ave' before it goes out?,shipping,shipping,0.771,easy
+TKT-00240,My account says 'pending verification'. What exactly do I need to do to complete it and get full access?,account,account,0.759,easy
+TKT-00378,I've moved to a new house. How do I update my shipping address for all future orders? My account profile doesn't seem to have a clear option for a default shipping address.,shipping,billing,0.575,hard
+TKT-00410,"Seriously, your customer support response times are atrocious. I've been waiting for ages for a simple answer. This is unacceptable!",general,billing,0.434,medium
+TKT-00026,"I canceled my subscription last week, but I just got a charge for this month. Please refund it immediately.",billing,account,0.472,easy
+TKT-00108,"Is the server down? I can't access your website at all. It's just showing a blank page, not even an error code. I've tried from multiple devices.",technical,technical,0.965,easy
+TKT-00425,"I'd like to suggest a new feature: the ability to export reports in a custom date range. Currently, it's only predefined options. I think this would be incredibly useful for many users.",general,technical,0.54,medium
+TKT-00218,"I've been trying to change my profile picture for days! It uploads, shows a success message, but then reverts to the old one every time I refresh. My friends are seeing the old picture too. Is this an account setting problem or a bug?",account,billing,0.455,hard
+TKT-00155,"After the latest update (version 3.2.1), the app crashes immediately upon launch. I can't even open it anymore, making it completely unusable. I've already tried reinstalling it.",technical,technical,0.727,easy
+TKT-00261,Could you please help me update my shipping address on file for my account? It's currently incorrect.,account,account,0.838,easy
+TKT-00345,I sent back product XYZ two weeks ago for a refund. I'm still waiting for the money to hit my account. Can you tell me when that will happen?,shipping,shipping,0.754,hard
+TKT-00066,"This is absolutely unacceptable! I was promised a discount when I signed up last month, but my latest bill shows the full price. I spent an hour on the phone with sales, and now I have to deal with this again? Fix it, or I'm cancelling everything.",billing,billing,0.775,easy
+TKT-00230,"I'm trying to set up two-factor authentication for added security, but I'm not seeing the option in my security settings. Am I missing something or is this a bug?",account,account,0.748,hard
+TKT-00039,"I just signed up for the free trial, but I'm worried about being charged automatically after it ends. How do I ensure I won't be charged if I decide not to continue, and where can I manage my trial settings?",billing,billing,0.822,hard
+TKT-00321,"Where is my package? The tracking number (XYZ123456789) hasn't updated in 5 days, and it was supposed to arrive yesterday. My order number is #1001.",shipping,shipping,0.769,easy
+TKT-00451,This isn't working for me.,general,billing,0.576,hard
+TKT-00098,"My credit card expired, how do I update it?",billing,billing,0.818,easy
+TKT-00033,"I want to upgrade my plan from Basic to Pro. Will my current billing cycle automatically adjust, or will I be charged a pro-rated amount immediately? I also want to make sure I understand the new recurring charge.",billing,shipping,0.55,hard
+TKT-00241,"Hi, I need to update the email address linked to my account. Could you please tell me how to do that?",account,account,0.85,easy
+TKT-00389,"I'm trying to print the return label for order #DEF-22334 from the email you sent, but the link keeps giving me a 'page not found' error. Can you help?",shipping,shipping,0.67,hard
+TKT-00402,Are you planning to open any physical stores in major cities anytime soon? I'd really love to see your products in person.,general,general,0.815,easy
+TKT-00220,"I signed up for the 7-day free trial, but my account dashboard immediately shows I'm on the 'Basic' paid plan and I can't access premium features. Did my trial somehow not activate correctly?",account,technical,0.397,hard
+TKT-00297,"I set up two accounts by accident, can you help me merge them or just deactivate one?",account,account,0.795,medium
+TKT-00091,Could you clarify the charges on my last statement? I see a 'service fee' I don't recognize and the total seems higher than expected given my current plan. I just want to understand the breakdown before my next payment.,billing,billing,0.789,medium
+TKT-00294,"I'm having trouble updating my profile information. Specifically, when I try to save my new address, it doesn't seem to store the changes, and reverts to the old one every time I refresh the page. Is there a known bug or am I doing something wrong?",account,shipping,0.54,hard
+TKT-00053,"Hey, my account balance is showing $0, but I know I have some credit left from a previous referral. Is there a glitch in the system, or am I missing something on the billing page?",billing,shipping,0.69,hard
+TKT-00114,My notifications aren't coming through on my phone. I've checked all my settings in the app and on my device. Is something broken on your end with push notifications?,technical,technical,0.891,medium
+TKT-00093,"Need a receipt for my purchase on the 5th, please.",billing,billing,0.785,easy
+TKT-00347,Why was I charged $15 for shipping when the website clearly stated 'free shipping on all orders over $50'? My order was $75!,shipping,account,0.442,hard
+TKT-00044,"I tried to make a payment, but it failed with an error 'Invalid Payment Method'. Is there an issue with your payment gateway or my card?",billing,technical,0.655,medium
+TKT-00376,Can I upgrade my shipping to express for order #CDE33445? I need it to arrive by Friday at the latest.,shipping,shipping,0.826,easy
+TKT-00138,"I am experiencing intermittent connectivity issues when using the desktop application. It frequently disconnects from the server, displaying a 'reconnecting...' message, then reconnects after a minute or two. This happens regardless of my internet connection quality (which is stable). It makes working impossible. Is there a specific port I need to open in my firewall, or is this a known issue with the application's connection handling?",technical,general,0.714,hard
+TKT-00031,I see a charge of $49.99 from your company on my bank statement that I don't recognize. Can you tell me what this is for?,billing,billing,0.978,medium
+TKT-00056,Is there a way to consolidate multiple invoices into one monthly statement? Managing several individual charges is getting tedious for our accounting department.,billing,technical,0.729,medium
+TKT-00113,I can't seem to find the option to change my profile picture anymore. Was it moved or removed in an smashing update? The help docs show it in a place where it no longer exists.,technical,technical,0.849,medium
+TKT-00498,Could you tell me more about your privacy policy and how you handle user data in general? I'm trying to be more aware of my online footprint.,general,billing,0.582,medium
+TKT-00469,"I tried using the search bar on your site, and it didn't return relevant results for 'advanced reporting'. Is there an issue with the search functionality, or could it be improved?",general,technical,0.547,medium
+TKT-00328,"I returned order #1007 two weeks ago, and I've received no confirmation about my refund yet. Can you check on the status of my refund?",shipping,shipping,0.841,medium
+TKT-00387,I need to change the delivery address for order #STU-55667. It's still processing and hasn't shipped yet. Is that possible?,shipping,shipping,0.853,medium
+TKT-00073,I need to dispute a charge on my account immediately. It's for an amount I never authorized and looks fraudulent.,billing,billing,0.721,medium
+TKT-00439,"This is urgent! I can't figure out how to do [specific task] in your new update, and it's preventing me from finishing my work. I need a quick answer on how to navigate this change.",general,account,0.577,hard
+TKT-00448,Do you have any plans to release a mobile app soon?,general,technical,0.488,medium
+TKT-00440,Could you send me some marketing materials or case studies that I can share with my company's leadership? We're considering rolling this out enterprise-wide.,general,general,0.721,medium
+TKT-00361,"My package was supposed to arrive yesterday, December 5th, but it's not here yet. The tracking still says 'in transit' with no updates since Monday. Can you please look into this for me? Order #ABC12345.",shipping,shipping,0.879,easy
+TKT-00247,I need to change my mailing address as I'm moving soon. Where can I update this in my account settings?,account,account,0.738,easy
+TKT-00127,"The new feature you rolled out last week, 'collaborative editing', is causing significant lag when more than two people are working on a document. It's almost unusable. What gives?",technical,technical,0.689,medium
+TKT-00137,"The notification system isn't working at all. I've checked all my settings in the app and on the web, and notifications are enabled for everything. Yet, I'm not getting any alerts for new messages or tasks. This started about three days ago. My phone notifications work for other apps, so it's not my device. Is there a server-side issue with notifications?",technical,technical,0.781,medium
+TKT-00381,"My order #XYZ-12345 was marked as delivered yesterday, but I haven't received anything. Can you please check the delivery status or location?",shipping,shipping,0.921,easy
